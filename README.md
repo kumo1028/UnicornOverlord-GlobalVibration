@@ -20,7 +20,7 @@ Nothing else in the game changes: graphics, gameplay and save data are untouched
 
 ### This version
 
-v0.6. Tested on Steam Deck with the built-in controller, using recomp version v1.8.0 and game build HK0105. Not tested on Windows.
+v0.7. Tested on Steam Deck with the built-in controller, using recomp version v1.8.0 and game build HK0105. Not tested on Windows.
 
 ### Before you install
 
@@ -41,7 +41,7 @@ This is not a data mod for the recomp's Mod Manager. It replaces the runtime fil
 
 To verify the installed file, its SHA-256 should be:
 
-`fb9d5529f2e865ada105ebd3f209d58e5e53f32edc304d4cf7b1e459ab70fcb8`
+`009c82aa6eb68ca5c052240c401a2109a4961db0613c9903834f5256d510286d`
 
 ### How to uninstall
 
@@ -73,7 +73,7 @@ If the game or the recomp is updated, this mod will stop working, and you will n
 
 ### 这个版本
 
-v0.6。已在 Steam Deck 上使用内置手柄测试通过，对应重编译版 v1.8.0、游戏版本 HK0105。Windows 未测试。
+v0.7。已在 Steam Deck 上使用内置手柄测试通过，对应重编译版 v1.8.0、游戏版本 HK0105。Windows 未测试。
 
 ### 安装前
 
@@ -94,7 +94,7 @@ v0.6。已在 Steam Deck 上使用内置手柄测试通过，对应重编译版 
 
 安装后可核对 `vwport` 的 SHA-256：
 
-`fb9d5529f2e865ada105ebd3f209d58e5e53f32edc304d4cf7b1e459ab70fcb8`
+`009c82aa6eb68ca5c052240c401a2109a4961db0613c9903834f5256d510286d`
 
 ### 卸载方法
 
