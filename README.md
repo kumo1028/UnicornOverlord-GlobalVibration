@@ -1,0 +1,97 @@
+# 圣兽之王全局震动模组
+
+给圣兽之王（PC 重编译版）添加手柄震动。游戏原本没有任何震动支持；安装这个模组后，攻击命中时手柄会给出震动反馈，在菜单里按键或移动光标时也会有一记轻震。
+
+请注意，这个重编译版没有插件系统，因此本模组不是插件，而是一个改动过的运行时文件 `vwport`。安装时只需替换这一个文件，卸载时把原版放回去即可，不会留下其他文件。
+
+## English — Global Vibration
+
+This is the global vibration mod for Unicorn Overlord (the PC recomp version). The game has no vibration of its own at all. With this mod, every part of the game gives feedback: your controller rumbles when an attack lands, and gives a light buzz when you press buttons or move the cursor in menus.
+
+Since the recomp has no plugin system, this mod is not a plugin; it is a patched runtime file named `vwport`. To install, replace that one file. To uninstall, put the original back. Nothing else is touched.
+
+### What you will feel
+
+In combat, every hit segment of an attack produces its own rumble: a three-hit combo gives three distinct rumbles, including the last one. Each hit starts strong, eases slightly, rises to a second peak, then fades out. That shaped response is what gives the feedback weight, rather than feeling like a flat, one-note pulse.
+
+In menus, confirming, cancelling, or pressing a shoulder button gives a short, light buzz. Moving the cursor with the D-pad or left stick does the same. Menus no longer feel silent.
+
+Nothing else in the game changes: graphics, gameplay and save data are untouched. Rumble is driven only by actual hits in combat, never by button presses during battle.
+
+### This version
+
+v0.6. Tested on Steam Deck with the built-in controller, using recomp version v1.8.0 and game build HK0105. Not tested on Windows.
+
+### How to install
+
+1. Close the game.
+2. Download this release and copy the included `vwport` over the game's runtime file:
+
+`.../UnicornOverlord/squashfs-root/usr/bin/_internal/runtime/bin/vwport`
+
+3. Overwrite the old `vwport`, then launch the game from Steam as usual.
+
+To verify the installed file, its SHA-256 should be:
+
+`fb9d5529f2e865ada105ebd3f209d58e5e53f32edc304d4cf7b1e459ab70fcb8`
+
+### How to uninstall
+
+From the release folder, run `./uninstall.sh`. It restores the original v1.8.0 file and restarts Steam for you.
+
+Alternatively, copy `vwport-original` over the same path manually. Either way, the game returns to its original state.
+
+The original file's SHA-256 is:
+
+`4f7987605a243097c97a3cfe907e1dd46189fea9dc1d92e3e1af3b425cad5452`
+
+### Requirements
+
+Recomp version v1.8.0, game build HK0105, and a controller with rumble motors. Linux and Steam Deck are supported; Windows is untested.
+
+If the game or the recomp is updated, this mod will stop working, and you will need to wait for an updated release.
+
+---
+
+## 中文
+
+### 会有什么手感
+
+战斗中，攻击的每一段命中都会单独震动：三段连击会有三次清楚的震动，包括最后一下。每一下先强震，随后略微减弱，再回升到第二个峰值，最后淡出。这样的起伏让反馈更有质感，而不是一下就结束的平直震动。
+
+在菜单中，确认、取消或按下肩键会触发一记短促的轻震；用十字键或左摇杆移动光标时同样会有轻震，让菜单操作不再毫无反馈。
+
+游戏的其他内容均不作改动：画面、玩法与存档都不受影响。震动只由战斗中的真实命中触发，战斗中按键不会引起震动。
+
+### 这个版本
+
+v0.6。已在 Steam Deck 上使用内置手柄测试通过，对应重编译版 v1.8.0、游戏版本 HK0105。Windows 未测试。
+
+### 安装方法
+
+1. 先关闭游戏。
+2. 下载发布包，将包内的 `vwport` 复制并覆盖到游戏的运行时路径：
+
+`.../UnicornOverlord/squashfs-root/usr/bin/_internal/runtime/bin/vwport`
+
+3. 覆盖旧的 `vwport` 后，照常从 Steam 启动游戏即可。
+
+安装后可核对 `vwport` 的 SHA-256：
+
+`fb9d5529f2e865ada105ebd3f209d58e5e53f32edc304d4cf7b1e459ab70fcb8`
+
+### 卸载方法
+
+打开发布包所在文件夹，运行 `./uninstall.sh`。脚本会恢复原版 v1.8.0 文件，并自动重启 Steam。
+
+也可以手动将 `vwport-original` 覆盖到同一路径。两种方式都会让游戏恢复到原始状态。
+
+原版文件的 SHA-256：
+
+`4f7987605a243097c97a3cfe907e1dd46189fea9dc1d92e3e1af3b425cad5452`
+
+### 运行要求
+
+需要重编译版 v1.8.0、游戏版本 HK0105，以及带震动马达的手柄。支持 Linux 与 Steam Deck；Windows 未测试。
+
+如果游戏或重编译版更新，本模组将停止工作，需等待适配新版本的发布。
