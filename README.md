@@ -22,6 +22,14 @@ Nothing else in the game changes: graphics, gameplay and save data are untouched
 
 v0.6. Tested on Steam Deck with the built-in controller, using recomp version v1.8.0 and game build HK0105. Not tested on Windows.
 
+### Before you install
+
+This mod depends on the upstream recomp [v1.8.0](https://github.com/hachi23/unicorn_overlord_pc/releases/tag/v1.8.0). Install that first.
+
+The recomp does not include the game itself. You need your own dump of the PS4 game: CUSA36381 v01.04, or the Hong Kong 1.05 package.
+
+This is not a data mod for the recomp's Mod Manager. It replaces the runtime file `vwport` directly, so it works no matter how you launch the game.
+
 ### How to install
 
 1. Close the game.
@@ -66,6 +74,14 @@ If the game or the recomp is updated, this mod will stop working, and you will n
 ### 这个版本
 
 v0.6。已在 Steam Deck 上使用内置手柄测试通过，对应重编译版 v1.8.0、游戏版本 HK0105。Windows 未测试。
+
+### 安装前
+
+这个模组依赖上游重编译版 [v1.8.0](https://github.com/hachi23/unicorn_overlord_pc/releases/tag/v1.8.0)，请先安装它。
+
+重编译版不包含游戏本体，你需要自己准备 PS4 版游戏的 dump：CUSA36381 v01.04，或者香港 1.05 包。
+
+这不是重编译版 Mod Manager 里的数据模组，而是直接替换运行时文件 `vwport`，所以不管你用什么方式启动游戏都能生效。
 
 ### 安装方法
 
