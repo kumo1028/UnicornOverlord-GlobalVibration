@@ -1,12 +1,12 @@
 #!/bin/bash
 # Unicorn Overlord rumble mod - uninstall.
-# Restores the pristine v1.8.0 vwport (vwport-original in this folder) over
+# Restores the pristine v1.9.2 vwport (vwport-original in this folder) over
 # the patched one, then restarts Steam. Safe to run any time.
 set -e
 cd "$(dirname "$0")"
 
 ORIG="vwport-original"
-EXPECTED="4f7987605a243097c97a3cfe907e1dd46189fea9dc1d92e3e1af3b425cad5452"
+EXPECTED="7870d5e1f641ca89649b0e104a07973003a5fc22d36be9bd6336193e597323e8"
 
 if [ ! -f "$ORIG" ]; then
     echo "ERROR: $ORIG not found next to uninstall.sh"
@@ -48,4 +48,4 @@ if systemctl --user is-active --quiet steam-launcher.service 2>/dev/null; then
     systemctl --user restart steam-launcher.service
     echo "Steam restarted."
 fi
-echo "Uninstall done. The game is back to the unmodified v1.8.0 runtime."
+echo "Uninstall done. The game is back to the unmodified v1.9.2 runtime."
